@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Weather",
+  "description": "A full-stack real-time weather application with a Node.js backend and React frontend.",
+  "requestFramePermissions": ["geolocation"]
+}
