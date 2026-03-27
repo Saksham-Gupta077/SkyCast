@@ -1,20 +1,154 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌦️ SkyCast - Real-Time Weather Application
 
-# Run and deploy your AI Studio app
+**SkyCast** is a real-time weather application built using **Flutter (frontend)** and **Python (backend)**. It provides accurate and up-to-date weather information with a clean and responsive user interface.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/0afb60f7-2f0f-48a2-b55e-95473bc58bab
+## 🚀 Features
 
-## Run Locally
+* 🌍 **Real-Time Weather Data**
+  Fetch live weather updates for any city
 
-**Prerequisites:**  Node.js
+* 🔎 **City Search**
+  Search weather by city name
 
+* 🌡️ **Detailed Weather Info**
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+  * Temperature
+  * Humidity
+  * Wind Speed
+  * Weather Conditions
+
+* 📅 **Weather Forecast**
+  View upcoming weather predictions
+
+* ⚡ **Fast API Response**
+  Backend handles optimized data processing
+
+* 🎨 **Modern UI**
+  Clean and responsive design using Flutter
+
+---
+
+## 🛠️ Tech Stack
+
+### 🎨 Frontend
+
+* Flutter
+* Dart
+
+### ⚙️ Backend
+
+* Python
+* FastAPI / Flask
+
+### 🌐 API
+
+* OpenWeatherMap API (or any weather API)
+
+---
+
+## 🧠 How It Works
+
+* User enters a city name in the Flutter app
+* Frontend sends request to Python backend
+* Backend fetches data from weather API
+* Processes and returns structured JSON
+* UI displays weather details in real-time
+
+---
+
+## 📂 Project Structure
+
+```bash
+SkyCast/
+│
+├── frontend/          # Flutter app
+│   ├── lib/
+│   └── pubspec.yaml
+│
+├── backend/           # Python API
+│   ├── main.py
+│   └── requirements.txt
+│
+└── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+### ✅ Prerequisites
+
+* Flutter installed
+* Python installed
+* API key from weather provider
+
+---
+
+## 📥 Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Saksham-Gupta077/SkyCast.git
+```
+
+---
+
+## ▶️ Run Backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+python main.py
+```
+
+---
+
+## ▶️ Run Frontend
+
+```bash
+cd frontend
+flutter pub get
+flutter run
+```
+
+---
+
+## 🌐 API Configuration
+
+* Add your API key in backend file:
+
+```python
+API_KEY = "your_api_key_here"
+```
+
+---
+
+## 🔮 Future Improvements
+
+* 📍 Location-based weather (GPS)
+* 🌙 Dark mode support
+* 💾 Save favorite cities
+* ☁️ Deploy backend to cloud
+* 📱 Publish app (Play Store)
+
+---
+
+## 🎯 Conclusion
+
+SkyCast demonstrates how a full-stack weather application can be built using **Flutter and Python**, combining real-time data, smooth UI, and efficient backend processing.
+
+---
+
+## 👨‍💻 Author
+
+**Saksham Gupta**
+GitHub: https://github.com/Saksham-Gupta077
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
